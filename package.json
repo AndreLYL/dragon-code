@@ -1,0 +1,16 @@
+{
+  "name": "dragon-code",
+  "version": "0.1.0",
+  "description": "Dragon Code - A multi-model coding agent based on Claude Code",
+  "license": "MIT",
+  "bin": {
+    "dragon": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "vendor/**/*"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

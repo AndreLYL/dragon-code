@@ -1,0 +1,30 @@
+{
+  "default_provider": "openrouter",
+  "providers": {
+    "openrouter": {
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "models": {
+        "claude-sonnet-4-20250514": "anthropic/claude-sonnet-4",
+        "claude-opus-4-20250514": "anthropic/claude-opus-4",
+        "claude-3-5-haiku-20241022": "anthropic/claude-3.5-haiku"
+      }
+    },
+    "ollama": {
+      "base_url": "http://localhost:11434/v1",
+      "api_key": "ollama",
+      "models": {
+        "claude-sonnet-4-20250514": "qwen2.5-coder:32b",
+        "claude-3-5-haiku-20241022": "qwen2.5-coder:7b"
+      }
+    },
+    "deepseek": {
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "models": {
+        "claude-sonnet-4-20250514": "deepseek-chat",
+        "claude-opus-4-20250514": "deepseek-reasoner"
+      }
+    }
+  }
+}
